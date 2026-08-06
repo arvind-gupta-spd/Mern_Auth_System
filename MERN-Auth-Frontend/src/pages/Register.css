@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg,
+            #667eea,
+            #764ba2,
+            #6a11cb);
+}
+
+.register-card h1 {
+    font-size: 38px !important;
+    font-weight: 700;
+    color: white !important;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.register-card p {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.8) !important;
+    margin-bottom: 25px;
+}
+
+.register-card h1 {
+    margin-bottom: 10px;
+}
+
+.register-card p {
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+.register-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.register-card input {
+    padding: 14px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+
+    font-size: 15px;
+}
+
+.register-card input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.register-card button {
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+
+    background: white;
+    color: #6a11cb;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+}
